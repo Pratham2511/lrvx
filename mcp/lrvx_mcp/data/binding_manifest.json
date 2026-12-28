@@ -20957,6 +20957,11 @@
         },
         {
           "kind": "method",
+          "name": "addIndicator",
+          "parent": "IndicatorGraph"
+        },
+        {
+          "kind": "method",
           "name": "addNode",
           "parent": "IndicatorGraph"
         },
@@ -20987,7 +20992,12 @@
         },
         {
           "kind": "method",
-          "name": "fieldCache",
+          "name": "extend",
+          "parent": "IndicatorGraph"
+        },
+        {
+          "kind": "method",
+          "name": "field",
           "parent": "IndicatorGraph"
         },
         {
@@ -21038,6 +21048,11 @@
         {
           "kind": "method",
           "name": "step",
+          "parent": "IndicatorGraph"
+        },
+        {
+          "kind": "method",
+          "name": "valueOf",
           "parent": "IndicatorGraph"
         },
         {
