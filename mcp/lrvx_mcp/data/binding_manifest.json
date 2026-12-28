@@ -21127,12 +21127,22 @@
         },
         {
           "kind": "method",
+          "name": "bucketDistance",
+          "parent": "L3OrderBook"
+        },
+        {
+          "kind": "method",
           "name": "buildFromSnapshot",
           "parent": "L3OrderBook"
         },
         {
           "kind": "method",
           "name": "deallocateOrderSlot",
+          "parent": "L3OrderBook"
+        },
+        {
+          "kind": "method",
+          "name": "eraseBucket",
           "parent": "L3OrderBook"
         },
         {
@@ -21177,6 +21187,11 @@
         },
         {
           "kind": "method",
+          "name": "homeBucket",
+          "parent": "L3OrderBook"
+        },
+        {
+          "kind": "method",
           "name": "insertOrderMapping",
           "parent": "L3OrderBook"
         },
@@ -21198,6 +21213,21 @@
         {
           "kind": "method",
           "name": "modifyOrder",
+          "parent": "L3OrderBook"
+        },
+        {
+          "kind": "method",
+          "name": "nextBucket",
+          "parent": "L3OrderBook"
+        },
+        {
+          "kind": "method",
+          "name": "orderBucket",
+          "parent": "L3OrderBook"
+        },
+        {
+          "kind": "method",
+          "name": "priceBucket",
           "parent": "L3OrderBook"
         },
         {
