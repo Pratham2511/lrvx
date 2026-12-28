@@ -27597,6 +27597,11 @@
         },
         {
           "kind": "method",
+          "name": "contextFor",
+          "parent": "Strategy"
+        },
+        {
+          "kind": "method",
           "name": "countBarInPosition",
           "parent": "Strategy"
         },
@@ -27812,6 +27817,11 @@
         },
         {
           "kind": "method",
+          "name": "overflowSlot",
+          "parent": "Strategy"
+        },
+        {
+          "kind": "method",
           "name": "position",
           "parent": "Strategy"
         },
@@ -27853,6 +27863,11 @@
         {
           "kind": "method",
           "name": "setSubscriberId",
+          "parent": "Strategy"
+        },
+        {
+          "kind": "method",
+          "name": "slotFor",
           "parent": "Strategy"
         },
         {
